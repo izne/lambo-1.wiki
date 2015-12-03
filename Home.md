@@ -1,5 +1,4 @@
-## Lambo-1 knowledge database
-
+## Lambo-1: a small experimental vacuum tube amplifier 
 
 All the relevant information about this project is collected here.
 
