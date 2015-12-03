@@ -1,4 +1,4 @@
-# Welcome to the Lambo-1 wiki!
+## Lambo-1 knowledge database
 
 
 All the relevant information about this project is collected here.
