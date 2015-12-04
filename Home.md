@@ -14,7 +14,7 @@ Every
 
 ### Solid-state PSU
 The first edition of the power supply is made with solid state "fast" diodes.
-Reservoir capacitor is 100µF and a 1M bleed resistor. It provides 300VDC after rectification.
+Reservoir capacitor is 100µF and a 1M bleed resistor. It provides 300VDC after rectification and 260-265VDC after loaded with the end stage.
 References: 
 * http://www.valvewizard.co.uk/psu.html
 * http://www.valvewizard.co.uk/bridge.html
